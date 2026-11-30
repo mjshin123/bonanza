@@ -11,6 +11,7 @@ import Tech from "../components/Tech.jsx";
 import Group from "../components/Group.jsx";
 import Network from "../components/Network.jsx";
 import News from "../components/News.jsx";
+import NoticePopup from "../components/NoticePopup.jsx";
 import { scrollToAnchor } from "../lib/scroll.js";
 
 export default function Home() {
@@ -32,6 +33,7 @@ export default function Home() {
       <Group />
       <Network />
       <News />
+      <NoticePopup />
     </>
   );
 }
